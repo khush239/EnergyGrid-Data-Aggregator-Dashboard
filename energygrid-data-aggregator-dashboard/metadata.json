@@ -1,0 +1,5 @@
+
+{
+  "name": "EnergyGrid Data Aggregator Dashboard",
+  "description": "A robust telemetry aggregator for 500 solar inverters with strict rate-limiting, signature verification, and batch processing logic."
+}
